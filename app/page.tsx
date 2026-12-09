@@ -2,6 +2,8 @@ import CartButton from "@/components/cart/cart-button";
 import { getProducts } from "@/services/product-service";
 import ProductList from "@/components/products/product-list";
 
+export const instant = false;
+
 export default async function Home() {
   const products = await getProducts();
 
